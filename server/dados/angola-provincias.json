@@ -1,0 +1,20 @@
+[
+  { "codigo": "AO-LUE", "nome": "Luanda" },
+  { "codigo": "AO-BEN", "nome": "Bengo" },
+  { "codigo": "AO-BNG", "nome": "Benguela" },
+  { "codigo": "AO-BIE", "nome": "Bié" },
+  { "codigo": "AO-CAB", "nome": "Cabinda" },
+  { "codigo": "AO-CCU", "nome": "Cuando Cubango" },
+  { "codigo": "AO-CNO", "nome": "Cuanza Norte" },
+  { "codigo": "AO-CUS", "nome": "Cuanza Sul" },
+  { "codigo": "AO-CNN", "nome": "Cunene" },
+  { "codigo": "AO-HUA", "nome": "Huambo" },
+  { "codigo": "AO-HUI", "nome": "Huíla" },
+  { "codigo": "AO-LNO", "nome": "Lunda Norte" },
+  { "codigo": "AO-LSU", "nome": "Lunda Sul" },
+  { "codigo": "AO-MAL", "nome": "Malanje" },
+  { "codigo": "AO-MOX", "nome": "Moxico" },
+  { "codigo": "AO-NAM", "nome": "Namibe" },
+  { "codigo": "AO-UIG", "nome": "Uíge" },
+  { "codigo": "AO-ZAI", "nome": "Zaire" }
+]
